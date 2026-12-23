@@ -45,4 +45,3 @@ def test_special_rule(total_sar: int, expected: str) -> None:
     result = order_status(total_sar)
     # Assert
     assert result == expected
-T
